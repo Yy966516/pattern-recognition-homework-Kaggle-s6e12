@@ -1,0 +1,28 @@
+{
+  "weight": 0.5,
+  "auc": 0.8382295495634664,
+  "gain": 0.00021714362956659627,
+  "selection_gain": 0.0002467529642833366,
+  "check_gain": 0.00019698822869562704,
+  "block_gains": [
+    0.00030508372541304674,
+    0.00012995887118227856,
+    0.0002548441331389206,
+    0.00016717906771557267,
+    0.00024201544578150713
+  ],
+  "positive_blocks": 5,
+  "sha256": "3c8b932f9b7d52c1cb7f89b582f6c5b10f5a23a619ce2b8a3261abc956927aaf",
+  "rows": 299867,
+  "models": [
+    "realmlp_A_s42",
+    "realmlp_B_s43"
+  ],
+  "kaggle_score": 0.83807,
+  "kaggle_rank": 951,
+  "kaggle_total_teams": 2418,
+  "result_source": "user-reported",
+  "incumbent": "v008",
+  "holdout_used": false,
+  "limitation": "Repeated historical development validation, not new independent CV; final holdout excluded."
+}

@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "seed": 42,
+  "index_semantics": "zero-based positional row indices in train.csv, excluding the header; use iloc, not id",
+  "train_shape": [
+    699689,
+    29
+  ],
+  "test_shape": [
+    299867,
+    28
+  ],
+  "submission_shape": [
+    299867,
+    2
+  ],
+  "features": [
+    "age",
+    "job_level",
+    "monthly_income",
+    "stock_option_level",
+    "salary_hike_pct",
+    "years_at_company",
+    "total_working_years",
+    "years_since_promotion",
+    "num_prior_companies",
+    "commute_minutes",
+    "overtime_hours_per_week",
+    "business_travel_days_per_year",
+    "training_hours",
+    "manager_support_score",
+    "burnout_score",
+    "engagement_score",
+    "work_life_balance_score",
+    "performance_rating",
+    "last_review_score",
+    "perceived_ai_job_risk",
+    "gender",
+    "marital_status",
+    "education_level",
+    "department",
+    "job_role",
+    "work_mode",
+    "uses_ai_tools_at_work"
+  ],
+  "excluded_features": [
+    "id"
+  ],
+  "positive_label": "Yes",
+  "source_sha256": {
+    "train.csv": "ea78fe32aa737b9408455a424ecf45865c3d67957989d47fd7713ed82016b784",
+    "test.csv": "224af40e82143ecb66cff90f9791b28f3b667c87d4b5fd8efe320af55b5869af",
+    "sample_submission.csv": "d96572c5b2d1a4d138950b9665179f96ec9875c511e44153a17aa0c2e35e8b60"
+  },
+  "config_sha256": "be5cd82c81db2af67ef15f4a6394d4997253fb9fe9468d20d6a438659e08dd57",
+  "splits": {
+    "train": {
+      "rows": 489782,
+      "positive": 87141,
+      "negative": 402641,
+      "positive_rate": 0.17791793083453455,
+      "indices_sha256": "e6fd850d23dfe4abf9aa8ccb2fdba23283f63c7a1fe2f4bab632a30b5e9ae753"
+    },
+    "validation": {
+      "rows": 104953,
+      "positive": 18673,
+      "negative": 86280,
+      "positive_rate": 0.17791773460501367,
+      "indices_sha256": "25121dc06cb3fa69a1bdff75b01105d516f0fcbc0a7aa791c2ebab537496006a"
+    },
+    "holdout": {
+      "rows": 104954,
+      "positive": 18673,
+      "negative": 86281,
+      "positive_rate": 0.17791603940774053,
+      "indices_sha256": "6b1d0ab008c82e45c568e1d39929ae0238b63f18d03d6c2938ff9d4cc1bd937a"
+    },
+    "common_train": {
+      "rows": 20000,
+      "positive": 3558,
+      "negative": 16442,
+      "positive_rate": 0.1779,
+      "indices_sha256": "4c24317bc96b65a4cd1a4a68699f8c7c8fbcd6fd56f13c23c5e83d7c3b061f55"
+    }
+  },
+  "checks": [
+    "schemas_match",
+    "IDs_unique_and_disjoint",
+    "submission_ID_order_matches",
+    "no_missing_cells",
+    "partition_complete_and_disjoint",
+    "common_subset_train_only",
+    "stratification_preserved",
+    "existing_indices_reproduced_if_present"
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sklearn": "1.9.0"
+  }
+}

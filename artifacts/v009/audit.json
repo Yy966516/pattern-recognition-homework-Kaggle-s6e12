@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "accepted": true,
+  "baseline_preserved": true,
+  "holdout_evaluated": false,
+  "validation_auc": 0.8382295495634664,
+  "gain": 0.00021714362956659627,
+  "rows": 299867,
+  "sha256": "3c8b932f9b7d52c1cb7f89b582f6c5b10f5a23a619ce2b8a3261abc956927aaf",
+  "changed_predictions_vs_v008": 299791
+}

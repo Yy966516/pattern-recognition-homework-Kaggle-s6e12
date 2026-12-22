@@ -1,0 +1,35 @@
+{
+  "project": "employee_attrition",
+  "competition": "playground-series-s6e12",
+  "seed": 42,
+  "data": {
+    "train": "train.csv",
+    "test": "test.csv",
+    "submission_template": "sample_submission.csv",
+    "id_column": "id",
+    "target_column": "attrition",
+    "target_mapping": {"No": 0, "Yes": 1}
+  },
+  "split": {
+    "method": "stratified_random",
+    "train_fraction": 0.70,
+    "validation_fraction": 0.15,
+    "holdout_fraction": 0.15,
+    "output": "artifacts/splits/split_indices.npz"
+  },
+  "comparison": {
+    "common_training_subset_size": 20000,
+    "baseline_models": ["GaussianNB", "LogisticRegression", "RBF_SVM", "MLP"],
+    "boosting_models": ["LightGBM", "CatBoost"],
+    "threads": 8,
+    "tuning_trials_per_boosting_model_max": 20
+  },
+  "evaluation": {
+    "primary_metric": "roc_auc",
+    "secondary_metrics": ["average_precision", "log_loss", "brier_score"],
+    "classification_threshold": 0.5,
+    "threshold_selection": "validation_only",
+    "holdout_policy": "evaluate_frozen_candidates_once_after_selection",
+    "bootstrap_repeats": 1000
+  }
+}

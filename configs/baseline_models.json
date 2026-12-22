@@ -1,0 +1,7 @@
+{
+  "GaussianNB": {"var_smoothing": 1e-9},
+  "LogisticRegression": {"C": 1.0, "max_iter": 1000, "solver": "lbfgs"},
+  "MLP": {"hidden_layer_sizes": [64, 32], "activation": "relu", "solver": "adam", "alpha": 0.001, "batch_size": 512, "learning_rate_init": 0.001, "early_stopping": false},
+  "RBF_SVM": {"C": 1.0, "gamma": "scale", "kernel": "rbf", "probability": true, "cache_size": 1024},
+  "mlp_training": {"max_epochs": 150, "patience": 15, "minimum_auc_improvement": 0.0001, "internal_validation_fraction": 0.1}
+}

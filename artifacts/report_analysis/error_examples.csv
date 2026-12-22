@@ -1,0 +1,21 @@
+﻿id,age,job_level,monthly_income,stock_option_level,salary_hike_pct,years_at_company,total_working_years,years_since_promotion,num_prior_companies,commute_minutes,overtime_hours_per_week,business_travel_days_per_year,training_hours,manager_support_score,burnout_score,engagement_score,work_life_balance_score,performance_rating,last_review_score,perceived_ai_job_risk,gender,marital_status,education_level,department,job_role,work_mode,uses_ai_tools_at_work,attrition,version,error_type,score
+46113,26,3,6076,0,15.5,5.0,6.0,1.3,1,60,23.0,21,9,3.5,10.0,3.8,3.6,3,7.3,7.5,Male,Single,Masters,Sales,Sales Manager,Onsite,False,No,v004,high_score_negative,0.9341660739107588
+682958,42,5,6348,1,8.7,10.6,14.2,2.2,2,38,21.8,7,18,2.4,9.4,3.1,3.0,3,8.6,6.5,Male,Married,Bachelors,Customer Support,Customer Success Manager,Onsite,False,No,v004,high_score_negative,0.92705560777685
+562269,43,3,5459,0,7.3,6.7,13.9,0.9,2,7,18.8,4,31,2.8,7.7,2.7,3.3,2,6.4,5.7,Female,Single,Bachelors,Marketing,Growth Manager,Remote,True,No,v004,high_score_negative,0.9125501233919898
+370760,36,2,5789,0,6.3,5.2,14.4,2.3,3,36,15.0,4,18,4.1,8.1,3.6,5.3,3,5.6,6.2,Female,Married,Masters,Marketing,Marketing Specialist,Hybrid,True,No,v004,high_score_negative,0.911887230203054
+186365,37,4,8883,1,2.0,9.4,17.0,4.3,3,3,19.4,7,20,5.4,7.7,5.0,3.1,3,7.1,4.4,Male,Married,Bachelors,Engineering,Data Engineer,Remote,True,No,v004,high_score_negative,0.9084882473589064
+660445,37,5,14091,1,13.8,11.8,17.0,1.1,3,7,3.3,21,34,8.0,1.9,9.4,8.0,4,8.8,5.2,Female,Married,Bachelors,Sales,Sales Manager,Remote,False,Yes,v004,low_score_positive,0.003179922493703433
+22257,53,5,10032,1,10.2,12.3,17.4,6.6,1,6,4.2,9,0,9.0,1.0,8.7,8.2,4,10.0,4.3,Male,Divorced,Bachelors,Customer Support,Customer Success Manager,Remote,False,Yes,v004,low_score_positive,0.0038717278938668826
+398056,32,2,7298,1,16.6,5.6,8.2,0.7,1,2,5.6,5,28,8.9,2.9,8.4,6.9,4,8.7,1.0,Female,Married,Masters,Engineering,Engineering Manager,Remote,True,Yes,v004,low_score_positive,0.004102008303733533
+25562,33,2,3955,0,16.8,9.1,10.8,0.5,0,38,2.2,8,29,10.0,2.6,9.5,6.5,4,8.9,4.5,Male,Divorced,Bachelors,Human Resources,HR Manager,Hybrid,False,Yes,v004,low_score_positive,0.004351317289963842
+623411,33,3,7759,0,10.4,9.0,13.0,1.5,2,8,3.7,24,23,7.2,1.0,8.5,7.5,4,10.0,2.9,Male,Single,Masters,Sales,Sales Development Rep,Remote,True,Yes,v004,low_score_positive,0.004522839549465065
+682958,42,5,6348,1,8.7,10.6,14.2,2.2,2,38,21.8,7,18,2.4,9.4,3.1,3.0,3,8.6,6.5,Male,Married,Bachelors,Customer Support,Customer Success Manager,Onsite,False,No,v006,high_score_negative,0.9128441969753512
+562269,43,3,5459,0,7.3,6.7,13.9,0.9,2,7,18.8,4,31,2.8,7.7,2.7,3.3,2,6.4,5.7,Female,Single,Bachelors,Marketing,Growth Manager,Remote,True,No,v006,high_score_negative,0.9117587670017455
+370760,36,2,5789,0,6.3,5.2,14.4,2.3,3,36,15.0,4,18,4.1,8.1,3.6,5.3,3,5.6,6.2,Female,Married,Masters,Marketing,Marketing Specialist,Hybrid,True,No,v006,high_score_negative,0.9109111533453825
+532959,37,3,7603,1,5.2,4.5,11.9,4.5,1,33,19.6,21,34,4.6,6.1,4.1,5.3,3,6.9,5.9,Male,Married,Bachelors,Sales,Account Executive,Hybrid,True,No,v006,high_score_negative,0.9073879408966735
+234961,36,3,8057,1,4.4,9.0,16.0,3.1,3,52,13.2,27,35,3.8,6.3,4.6,4.4,3,8.2,9.0,Female,Married,Bachelors,Operations,Program Manager,Onsite,False,No,v006,high_score_negative,0.9050009462229519
+660445,37,5,14091,1,13.8,11.8,17.0,1.1,3,7,3.3,21,34,8.0,1.9,9.4,8.0,4,8.8,5.2,Female,Married,Bachelors,Sales,Sales Manager,Remote,False,Yes,v006,low_score_positive,0.0030631121561848027
+25562,33,2,3955,0,16.8,9.1,10.8,0.5,0,38,2.2,8,29,10.0,2.6,9.5,6.5,4,8.9,4.5,Male,Divorced,Bachelors,Human Resources,HR Manager,Hybrid,False,Yes,v006,low_score_positive,0.0040133618877268755
+623411,33,3,7759,0,10.4,9.0,13.0,1.5,2,8,3.7,24,23,7.2,1.0,8.5,7.5,4,10.0,2.9,Male,Single,Masters,Sales,Sales Development Rep,Remote,True,Yes,v006,low_score_positive,0.004137446295041395
+398056,32,2,7298,1,16.6,5.6,8.2,0.7,1,2,5.6,5,28,8.9,2.9,8.4,6.9,4,8.7,1.0,Female,Married,Masters,Engineering,Engineering Manager,Remote,True,Yes,v006,low_score_positive,0.004163648078683598
+22257,53,5,10032,1,10.2,12.3,17.4,6.6,1,6,4.2,9,0,9.0,1.0,8.7,8.2,4,10.0,4.3,Male,Divorced,Bachelors,Customer Support,Customer Success Manager,Remote,False,Yes,v006,low_score_positive,0.0042419359166297665

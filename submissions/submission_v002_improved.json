@@ -1,0 +1,35 @@
+{
+  "file": "submission_v002_improved.csv",
+  "strategy": {
+    "method": "probability",
+    "models": [
+      "lgb_leaves15",
+      "cat_depth7"
+    ],
+    "weight_second": 0.6,
+    "validation_auc": 0.8371653768574098
+  },
+  "refit_training_rows": 594735,
+  "holdout_used": false,
+  "rows": 299867,
+  "sha256": "2ace21862a2862865cc6ade18ec353f7ee2018be611685b78ce7e38e4187c5ef",
+  "probability_min": 0.0006319614012053052,
+  "probability_max": 0.9685174812992166,
+  "refit_runs": [
+    {
+      "model": "lgb_leaves15",
+      "seconds": 25.20504449999862,
+      "rows": 594735
+    },
+    {
+      "model": "cat_depth7",
+      "seconds": 472.71183539999765,
+      "rows": 594735
+    }
+  ],
+  "kaggle_score": 0.83711,
+  "kaggle_rank": 1441,
+  "note": "Validation score belongs to 70% training fits; submission refits on train+validation. Rank blending outputs ranking scores, not calibrated risk probabilities.",
+  "kaggle_total_teams": 2126,
+  "result_source": "user-reported"
+}

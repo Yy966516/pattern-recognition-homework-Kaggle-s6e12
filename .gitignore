@@ -1,0 +1,38 @@
+# Raw competition data
+/train.csv
+/test.csv
+/sample_submission.csv
+
+# Model weights and heavy prediction caches
+/artifacts/**/models/
+/artifacts/**/*.joblib
+/artifacts/**/*.pkl
+/artifacts/**/*.ubj
+/artifacts/**/*.incomplete
+/artifacts/**/*.npz
+
+# Local-only materials
+/references/
+/tmp/
+/submission_materials/
+/release/
+
+# Environments and caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem

@@ -1,0 +1,19 @@
+{
+  "roc_auc": 0.8382331363361971,
+  "average_precision": 0.5494618296490394,
+  "rows": 104954,
+  "positives": 18673,
+  "negatives": 86281,
+  "positive_rate": 0.17791603940774053,
+  "auc_ci_low": 0.8351811378149004,
+  "auc_ci_high": 0.8411916786455678,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20261222,
+  "bootstrap_method": "stratified, fixed predictions, percentile interval",
+  "log_loss_brier_calibration_reported": false,
+  "threshold_metrics_reported": false,
+  "version": "v009-dev-refit",
+  "original_kaggle_v009_public_auc": 0.83807,
+  "original_kaggle_v009_rank": "951/2418",
+  "note": "independent local holdout of the reconstructed v009-dev-refit; not the original Kaggle submission"
+}

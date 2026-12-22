@@ -1,0 +1,10 @@
+﻿version,file,rows,sha256,metadata_sha256_matches,all_format_checks_pass,local_validation_auc,kaggle_score,kaggle_rank,holdout_used,note
+v001,submission_v001_baseline.csv,299867,cd2edd88bb5a35590ff663c3c0769ae5d493b02570cc0733746c318566bd7cba,True,True,0.8303996475862886,0.83094,2051.0,,Provisional model trained on common_train only; holdout not evaluated; not final full-data fit
+v002,submission_v002_improved.csv,299867,2ace21862a2862865cc6ade18ec353f7ee2018be611685b78ce7e38e4187c5ef,True,True,,0.83711,1441.0,False,"Validation score belongs to 70% training fits; submission refits on train+validation. Rank blending outputs ranking scores, not calibrated risk probabilities."
+v003,submission_v003.csv,299867,82266a5913f34333da9bdaa0cb6be71ddbe26778060aa8f06093ac4bb6017f64,True,True,,0.83753,1115.0,False,
+v004,submission_v004.csv,299867,ce60562cc3b43527ea8787e0c4a05b220436fd543cef318619a3ea8a1b16915a,True,True,,0.83774,1038.0,False,
+v005,submission_v005.csv,299867,7aab6abb287899782b8ba73eb700e5ca1037ff04f3571538337566bb65f2538a,True,True,,0.83774,,False,
+v006,submission_v006.csv,299867,36cda63c1e830a78e2f86e8c765dc1621ce7873add3c29b1fc0e3114914e12cf,True,True,0.8376161242332318,0.83777,1055.0,False,Outer-fold fits overlap with meta-fold training models; nested weights diagnostic is not fully nested retraining. Incumbent blend lacks fully matched OOF.
+v007,submission_v007.csv,299867,2ae8a95e7cd9303521f121b5ed9d64adc3a036b2a0ef1ba25a67840dcaa1a18f,True,True,0.8379134602677151,0.83798,986.0,False,"Candidate and weights selected on reused historical validation. Block stability is diagnostic, not fresh CV. New model not refitted on validation."
+v008,submission_v008.csv,299867,b273390b2c9d556b8af5cf38f26aa897bb2437024a10132c8a74a62684297018,True,True,0.8380124059338998,0.83801,,False,Both halves and blocks are reused development validation; not a fresh independent test or nested CV.
+v009,submission_v009.csv,299867,3c8b932f9b7d52c1cb7f89b582f6c5b10f5a23a619ce2b8a3261abc956927aaf,True,True,0.8382295495634664,0.83807,951.0,False,"Repeated historical development validation, not new independent CV; final holdout excluded."

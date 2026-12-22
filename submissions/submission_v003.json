@@ -1,0 +1,23 @@
+{
+  "selected": {
+    "name": "net",
+    "method": "percentile",
+    "w": 0.3,
+    "auc": 0.8373955013177156,
+    "part1": 0.0004118622535266292,
+    "part2": 0.0001999188222522319,
+    "part3": -1.2567655879314188e-06,
+    "part4": 0.0002960242793917933,
+    "part5": 0.00023088776368429542
+  },
+  "base_auc": 0.8371653768574098,
+  "rows": 299867,
+  "refit_rows": 594735,
+  "holdout_used": false,
+  "mean_rank_change": 2241.0596764565626,
+  "sha256": "82266a5913f34333da9bdaa0cb6be71ddbe26778060aa8f06093ac4bb6017f64",
+  "kaggle_score": 0.83753,
+  "kaggle_rank": 1115,
+  "kaggle_total_teams": 2126,
+  "result_source": "user-reported"
+}

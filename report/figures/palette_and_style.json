@@ -1,0 +1,50 @@
+{
+  "models": {
+    "LogisticRegression": "#D15354",
+    "GaussianNB": "#BFC7E5",
+    "SVM": "#5E82A2",
+    "MLP": "#5094D5",
+    "LightGBM": "#E8B86C",
+    "CatBoost": "#F9AD95",
+    "XGBoost": "#ABD8E5"
+  },
+  "versions": {
+    "v001": "#D15354",
+    "v002": "#7EB6D5",
+    "v003": "#BDE2ED",
+    "v004": "#F0FAD9",
+    "v005": "#FEEAA1",
+    "v006": "#FCB567",
+    "v007": "#E6A6C9",
+    "v008": "#7FC8B8",
+    "v009": "#B39DDB"
+  },
+  "features": {
+    "raw": "#C68DC0",
+    "raw_plus_stair": "#C2E0EE",
+    "raw_plus_stair_plus_TE": "#DBC8ED"
+  },
+  "fusions": {
+    "probability": "#5F89B1",
+    "percentile": "#C5E9E3",
+    "normal": "#F2DADA"
+  },
+  "classes": {
+    "0": "#0072B2",
+    "1": "#D55E00"
+  },
+  "style": {
+    "ticks": "inward",
+    "spine_cap": "butt",
+    "axis_font": 10,
+    "tick_font": 9,
+    "panel_caption_font": 12,
+    "panel_caption_weight": "bold",
+    "dpi": 300
+  },
+  "references": [
+    "https://jfly.uni-koeln.de/color/",
+    "https://colorbrewer2.org/"
+  ],
+  "scope": "saved development results only; no model training or final holdout access"
+}

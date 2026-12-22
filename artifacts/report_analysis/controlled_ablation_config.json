@@ -1,0 +1,18 @@
+{
+  "parameters": {
+    "n_estimators": 650,
+    "learning_rate": 0.035,
+    "num_leaves": 15,
+    "min_child_samples": 200,
+    "reg_lambda": 20,
+    "n_jobs": 6,
+    "random_state": 941,
+    "verbosity": -1,
+    "force_col_wise": true,
+    "deterministic": true
+  },
+  "seed": 941,
+  "train_rows": 100000,
+  "encoding": "five internal folds; all raw values converted to str; smoothing 100",
+  "final_holdout_used": false
+}

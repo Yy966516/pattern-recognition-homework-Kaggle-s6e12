@@ -1,0 +1,212 @@
+{
+  "status": "passed",
+  "submission": "submissions\\submission_v007.csv",
+  "sha256": "2ae8a95e7cd9303521f121b5ed9d64adc3a036b2a0ef1ba25a67840dcaa1a18f",
+  "rows": 299867,
+  "validation_auc": 0.8379134602677151,
+  "validation_gain": 0.00029733603448323337,
+  "conditional_fixed_prediction_ci95": [
+    0.00018835803816324352,
+    0.0004063140308032232
+  ],
+  "selection_caveat": "Interval excludes model/weight selection uncertainty. Historical validation reused; no final holdout evaluation.",
+  "holdout_used": false,
+  "training_rows": 489782,
+  "validation_rows": 104953,
+  "prediction_range": [
+    0.0005084380498488,
+    0.9699793179943976
+  ],
+  "models": {
+    "cat_digit": {
+      "seconds": 52.467582199999924,
+      "training_rows": 489782,
+      "features": 39,
+      "params": {
+        "iterations": 650,
+        "learning_rate": 0.07,
+        "depth": 6,
+        "l2_leaf_reg": 8,
+        "loss_function": "Logloss",
+        "thread_count": 6,
+        "random_seed": 42,
+        "verbose": false,
+        "one_hot_max_size": 32,
+        "allow_writing_files": false
+      },
+      "validation_auc": 0.836969205461062,
+      "holdout_used": false,
+      "evaluation_scope": "reused historical validation; not independent final evaluation"
+    },
+    "cat_raw": {
+      "seconds": 44.71192589999964,
+      "training_rows": 489782,
+      "features": 27,
+      "params": {
+        "iterations": 650,
+        "learning_rate": 0.07,
+        "depth": 6,
+        "l2_leaf_reg": 8,
+        "loss_function": "Logloss",
+        "thread_count": 6,
+        "random_seed": 42,
+        "verbose": false,
+        "one_hot_max_size": 32,
+        "allow_writing_files": false
+      },
+      "validation_auc": 0.8367021151004772,
+      "holdout_used": false,
+      "evaluation_scope": "reused historical validation; not independent final evaluation"
+    },
+    "glm_lgb": {
+      "seconds": 31.030666099999962,
+      "training_rows": 489782,
+      "features": 120,
+      "params": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 0.7,
+        "importance_type": "split",
+        "learning_rate": 0.035,
+        "max_depth": 4,
+        "min_child_samples": 200,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 850,
+        "n_jobs": 6,
+        "num_leaves": 8,
+        "objective": null,
+        "random_state": 742,
+        "reg_alpha": 0.0,
+        "reg_lambda": 20,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "extra_trees": false,
+        "verbosity": -1,
+        "force_col_wise": true
+      },
+      "validation_auc": 0.8377953774425977,
+      "holdout_used": false,
+      "evaluation_scope": "reused historical validation; not independent final evaluation"
+    },
+    "glm_lgb_extra": {
+      "seconds": 29.77492510000002,
+      "training_rows": 489782,
+      "features": 120,
+      "params": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 0.7,
+        "importance_type": "split",
+        "learning_rate": 0.035,
+        "max_depth": 4,
+        "min_child_samples": 200,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 850,
+        "n_jobs": 6,
+        "num_leaves": 8,
+        "objective": null,
+        "random_state": 742,
+        "reg_alpha": 0.0,
+        "reg_lambda": 20,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "extra_trees": true,
+        "verbosity": -1,
+        "force_col_wise": true
+      },
+      "validation_auc": 0.837854000509116,
+      "holdout_used": false,
+      "evaluation_scope": "reused historical validation; not independent final evaluation"
+    },
+    "realmlp_pilot": {
+      "seconds": 103.88902069999995,
+      "training_rows": 100000,
+      "features": 100,
+      "params": {
+        "device": "cpu",
+        "verbosity": 0,
+        "val_fraction": 0.0,
+        "use_early_stopping": false,
+        "n_ens": 4,
+        "n_epochs": 3,
+        "batch_size": 288,
+        "lr": 0.073,
+        "wd": 0.038,
+        "sq_mom": 0.988,
+        "lr_sched": "flat_anneal",
+        "wd_sched": "cos_log_15",
+        "first_layer_lr_factor": 0.25,
+        "embedding_size": 5,
+        "max_one_hot_cat_size": 16,
+        "hidden_sizes": [
+          512,
+          256,
+          128
+        ],
+        "act": "silu",
+        "p_drop": 0.05,
+        "p_drop_sched": "pow5",
+        "plr_hidden_1": 16,
+        "plr_hidden_2": 8,
+        "plr_act_name": "gelu",
+        "plr_lr_factor": 0.1151,
+        "plr_sigma": 0.75,
+        "ls_eps": 0.01,
+        "ls_eps_sched": "sqrt_cos",
+        "add_front_scale": false,
+        "bias_init_mode": "neg-uniform-dynamic-2",
+        "tfms": [
+          "one_hot",
+          "median_center",
+          "robust_scale",
+          "smooth_clip",
+          "embedding",
+          "l2_normalize"
+        ]
+      },
+      "adaptation": "single input view A, single seed, four ensemble members; not full reference reproduction",
+      "validation_auc": 0.8322074614139089,
+      "holdout_used": false,
+      "evaluation_scope": "reused historical validation; not independent final evaluation"
+    }
+  },
+  "source_files": [
+    {
+      "file": "references\\v007\\catboost_glm_shift.txt",
+      "sha256": "1ac0e93d0f0037fbdbae55c39fb80291bb9ef343be100b2d1bafa4adb0740229"
+    },
+    {
+      "file": "references\\v007\\four_model_ensemble.txt",
+      "sha256": "deac53b391e3b20826e2ba78bf486bf230e0ea9b7f3d7192f158197ed37255bc"
+    },
+    {
+      "file": "references\\v007\\generative_tf_stack.txt",
+      "sha256": "ad42bc8789a54451306bbea041af78e6410fb8b38a77e2d1212cf7f9b10847fa"
+    },
+    {
+      "file": "references\\v007\\plateau_analysis.txt",
+      "sha256": "394e98f5b663bd1be0c5e02fef007fc7833ab9a07a233e28b5581391fda72021"
+    },
+    {
+      "file": "references\\v007\\realmlp_training.txt",
+      "sha256": "008b91dc9d363dbbac3cb1c4d88f79f63f9ee3f804de79948f1e9b9cdfd21567"
+    }
+  ],
+  "script_hashes": {
+    "v7_experiments.py": "630ca01fb4a73cbd43530e558cc93616d32cf100a89e400605b8366601d5074d",
+    "audit_v7.py": "d2fb7aa5de9a4f70314b414e63411f759ff4b350662760afc0e70574a52f5ec9"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "catboost": "1.2.10",
+    "lightgbm": "4.6.0",
+    "torch": "2.7.1+cpu",
+    "pytabkit": "1.8.0"
+  }
+}

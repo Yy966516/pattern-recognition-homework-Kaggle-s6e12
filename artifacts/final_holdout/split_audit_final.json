@@ -1,0 +1,57 @@
+{
+  "scope": "split audit before final holdout; no model fit or holdout label scoring",
+  "rows_train_csv": 699689,
+  "checks": {
+    "lengths": {
+      "train": 489782,
+      "validation": 104953,
+      "holdout": 104954,
+      "common_train": 20000
+    },
+    "train_validation_holdout_sum_equals_rows": true,
+    "development_sum_equals_rows": true,
+    "all_indices_in_range": true,
+    "all_indices_unique": true,
+    "partition_disjoint": true,
+    "partition_covers_all_rows": true,
+    "common_train_subset_of_train": true,
+    "train_ids_unique": true,
+    "row_order_id_lookup_present": true,
+    "train_rows_match_split_sum": true
+  },
+  "splits": {
+    "train": {
+      "rows": 489782,
+      "first_index": 0,
+      "last_index": 699688,
+      "indices_sha256": "e6fd850d23dfe4abf9aa8ccb2fdba23283f63c7a1fe2f4bab632a30b5e9ae753"
+    },
+    "validation": {
+      "rows": 104953,
+      "first_index": 5,
+      "last_index": 699686,
+      "indices_sha256": "25121dc06cb3fa69a1bdff75b01105d516f0fcbc0a7aa791c2ebab537496006a"
+    },
+    "holdout": {
+      "rows": 104954,
+      "first_index": 7,
+      "last_index": 699679,
+      "indices_sha256": "6b1d0ab008c82e45c568e1d39929ae0238b63f18d03d6c2938ff9d4cc1bd937a"
+    },
+    "common_train": {
+      "rows": 20000,
+      "first_index": 43,
+      "last_index": 699597,
+      "indices_sha256": "4c24317bc96b65a4cd1a4a68699f8c7c8fbcd6fd56f13c23c5e83d7c3b061f55"
+    }
+  },
+  "split_indices_sha256": "cdab4bae00fa225783d4df78e59f618f21c156067cb0d2d164dedcebb5fc961d",
+  "train_csv_row_order_sha256": "7a91b485aac160ef1c2057951c40b15e39448a30985e16526b06b1d39527c68a",
+  "source_sha256_matches_split_audit": {
+    "train.csv": true,
+    "test.csv": true,
+    "sample_submission.csv": true
+  },
+  "source_ids_unique": true,
+  "holdout_labels_not_read_by_this_script": true
+}

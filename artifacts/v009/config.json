@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "view": "A",
+      "seed": 42,
+      "lr": 0.073
+    },
+    {
+      "view": "B",
+      "seed": 43,
+      "lr": 0.05
+    }
+  ],
+  "n_ens": 8,
+  "n_epochs": 3,
+  "weights": [
+    0.1,
+    0.2,
+    0.35,
+    0.5
+  ],
+  "min_gain": 5e-05,
+  "split_seed": 942
+}

@@ -1,0 +1,23 @@
+{
+  "name": "glm_lgb",
+  "weight": 0.35,
+  "auc": 0.8379134602677151,
+  "gain": 0.000297336034483231,
+  "positive_blocks": 5,
+  "block_gains": [
+    0.0002682806639943136,
+    0.00037045105161803704,
+    0.00039467094153144977,
+    0.0004302548546494256,
+    3.091540130817361e-05
+  ],
+  "rows": 299867,
+  "sha256": "2ae8a95e7cd9303521f121b5ed9d64adc3a036b2a0ef1ba25a67840dcaa1a18f",
+  "kaggle_score": 0.83798,
+  "kaggle_rank": 986,
+  "kaggle_total_teams": 2183,
+  "holdout_used": false,
+  "incumbent": "v006",
+  "new_model_training_rows": 489782,
+  "limitation": "Candidate and weights selected on reused historical validation. Block stability is diagnostic, not fresh CV. New model not refitted on validation."
+}

@@ -1,0 +1,4 @@
+﻿baseline,candidate,auc_baseline,auc_candidate,gain,ci95_low,ci95_high,note
+v006,v007,0.8376161242332318,0.8379134602677151,0.00029733603448323337,0.00018835803816324352,0.0004063140308032232,Conditional on fixed predictions; excludes model/weight selection and repeated validation use
+v007,v008,0.8379134602677151,0.8380124059338998,9.894566618453838e-05,6.630635144789311e-06,0.00019126069722428746,Conditional on fixed predictions; excludes model/weight selection and repeated validation use
+v008,v009,0.8380124059338998,0.8382295495634664,0.000217143629566771,8.065344318074278e-05,0.0003536338159527992,Conditional on fixed predictions; excludes model/weight selection and repeated validation use

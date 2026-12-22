@@ -1,0 +1,22 @@
+{
+  "scope": "fixed training partition only; no validation or holdout target exploration",
+  "rows": 489782,
+  "features": 27,
+  "numeric_features": 20,
+  "categorical_features": 7,
+  "positive": 87141,
+  "negative": 402641,
+  "positive_rate": 0.17791793083453455,
+  "missing_cells": 0,
+  "duplicate_feature_rows": 0,
+  "feature_groups_with_conflicting_labels": 0,
+  "constant_features": [],
+  "plausibility_flags": {
+    "negative_age": 0,
+    "negative_monthly_income": 0,
+    "company_tenure_exceeds_total_experience": 1428,
+    "years_since_promotion_exceeds_company_tenure": 617,
+    "total_experience_exceeds_age": 0
+  },
+  "training_indices_sha256": "e6fd850d23dfe4abf9aa8ccb2fdba23283f63c7a1fe2f4bab632a30b5e9ae753"
+}

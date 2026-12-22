@@ -1,0 +1,24 @@
+{
+  "auc_v003": 0.8373955013177156,
+  "meta_oof_auc": 0.8374888775194765,
+  "gain": 9.337620176097516e-05,
+  "coefficients": {
+    "lgb_leaves15": 0.1713609008866271,
+    "cat_depth7": 0.1511449167979268,
+    "net": 0.10034975988988062,
+    "plain": 0.06965734702608212,
+    "cross": 0.13486910046489048,
+    "smooth": 0.0747774582295252,
+    "offset": 0.3893226048073816,
+    "additive": -0.0793372472420079
+  },
+  "intercept": 0.019861027867068396,
+  "holdout_used": false,
+  "rows": 299867,
+  "refit_rows": 594735,
+  "sha256": "ce60562cc3b43527ea8787e0c4a05b220436fd543cef318619a3ea8a1b16915a",
+  "kaggle_score": 0.83774,
+  "kaggle_rank": 1038,
+  "kaggle_total_teams": 2126,
+  "result_source": "user-reported"
+}

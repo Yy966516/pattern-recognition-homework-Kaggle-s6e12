@@ -1,0 +1,56 @@
+{
+  "scope": "all v001-v009 submission files; no holdout label loading",
+  "split_holdout_disjoint": true,
+  "versions_checked": 9,
+  "all_format_checks_pass": true,
+  "all_metadata_hashes_match": true,
+  "v009_sha256": "3c8b932f9b7d52c1cb7f89b582f6c5b10f5a23a619ce2b8a3261abc956927aaf",
+  "rows": [
+    {
+      "version": "v001",
+      "kaggle_score": 0.83094,
+      "kaggle_rank": 2051.0
+    },
+    {
+      "version": "v002",
+      "kaggle_score": 0.83711,
+      "kaggle_rank": 1441.0
+    },
+    {
+      "version": "v003",
+      "kaggle_score": 0.83753,
+      "kaggle_rank": 1115.0
+    },
+    {
+      "version": "v004",
+      "kaggle_score": 0.83774,
+      "kaggle_rank": 1038.0
+    },
+    {
+      "version": "v005",
+      "kaggle_score": 0.83774,
+      "kaggle_rank": NaN
+    },
+    {
+      "version": "v006",
+      "kaggle_score": 0.83777,
+      "kaggle_rank": 1055.0
+    },
+    {
+      "version": "v007",
+      "kaggle_score": 0.83798,
+      "kaggle_rank": 986.0
+    },
+    {
+      "version": "v008",
+      "kaggle_score": 0.83801,
+      "kaggle_rank": NaN
+    },
+    {
+      "version": "v009",
+      "kaggle_score": 0.83807,
+      "kaggle_rank": 951.0
+    }
+  ],
+  "limitation": "Recorded scores are user feedback; holdout was not evaluated. Format checks do not validate model quality."
+}

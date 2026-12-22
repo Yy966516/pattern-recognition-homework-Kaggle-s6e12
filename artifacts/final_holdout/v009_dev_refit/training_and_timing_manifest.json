@@ -1,0 +1,139 @@
+{
+  "version": "v009-dev-refit",
+  "training_scope": "missing v003/v004/v006 components retrained on development rows; saved holdout-free components reused",
+  "development_rows": 594735,
+  "components": {
+    "v002_lgb_leaves15": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "reused"
+    },
+    "v002_cat_depth7": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "reused"
+    },
+    "v003_net": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "seeds": [
+        42,
+        137,
+        2026
+      ],
+      "snapshot_epochs": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "test_maxdiff_vs_saved_dev_refit": 2.3841858043383013e-08
+    },
+    "v004_plain": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v004_cross": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v004_smooth": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 1.4901161193847656e-08
+    },
+    "v004_additive": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v004_offset": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v006_glm": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v006_raw_stair": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v006_value_te": {
+      "training_rows": 594735,
+      "training_range": "development",
+      "status": "retrained",
+      "test_maxdiff_vs_saved_dev_refit": 0.0
+    },
+    "v007": {
+      "training_rows": 489782,
+      "training_range": "train",
+      "status": "reused",
+      "note": "two GLM-LightGBM models"
+    },
+    "v008": {
+      "training_rows": 489782,
+      "training_range": "train",
+      "status": "reused",
+      "note": "six GLM-LightGBM models"
+    },
+    "v009_realmlp": {
+      "training_rows": 489782,
+      "training_range": "train",
+      "status": "reused",
+      "note": "two RealMLP views, 8 internal members each, 3 epochs"
+    }
+  },
+  "fusion_weights": {
+    "v006_component": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "v006_v004_vs_own": [
+      0.5,
+      0.5
+    ],
+    "v008_v006_vs_pool": [
+      0.35,
+      0.65
+    ],
+    "v009_v008_vs_realmlp": [
+      0.5,
+      0.5
+    ]
+  },
+  "timings_seconds": {
+    "reused_component_reload_check": 150.9,
+    "v002_tree_predictions": 2.46,
+    "v003_training": 109.0,
+    "v003_prediction_from_saved_bundle": 34.5,
+    "v004_plain_plus_cross_catboost_training": 172.0,
+    "v004_smooth_training_plus_prediction": 911.2,
+    "v004_additive_offset_training": 41.8,
+    "v006_five_fold_training": 420.6,
+    "final_composition": 2.36,
+    "evaluation_script": 89.52,
+    "unified_inference_reload_check": 253.4
+  },
+  "core_total_seconds": 2187.74,
+  "core_total_minutes": 36.462333333333326,
+  "note": "times are measured wall-clock segments; v004 CatBoost time is the sum of the two reported training durations. Informational report generation is outside the core.",
+  "reload_check": "reload_check.json",
+  "prediction_sha256": "2bdb100363fdbebbad955b60f53b8eb666df820d8a1549fcf0ab5a6441351abe",
+  "frozen_config_sha256": "9194c334b6def81cd806e85519a50b23b77d3faff61800f9e94ddebcf2d2ab0e"
+}

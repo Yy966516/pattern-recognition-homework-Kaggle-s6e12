@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "rows": 299867,
+  "sha256": "b273390b2c9d556b8af5cf38f26aa897bb2437024a10132c8a74a62684297018",
+  "validation_auc": 0.8380124059338998,
+  "changed_predictions_vs_v007": 299771,
+  "train_rows": 489782,
+  "validation_rows": 104953,
+  "isolated_holdout_rows": 104954,
+  "holdout_evaluated": false,
+  "v007_preserved": true
+}

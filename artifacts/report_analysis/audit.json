@@ -1,0 +1,15 @@
+{
+  "scope": "historical validation only; no final holdout predictions",
+  "shap_model": "cat_depth7 trained on 489782 rows",
+  "shap_rows": 2000,
+  "permutation_rows": 12000,
+  "permutation_repeats": 2,
+  "shap_additivity_passed": true,
+  "threshold_note": "threshold chosen on half validation, evaluated on other half; models and versions already selected using development data",
+  "limitations": [
+    "CatBoost explanations describe one component, not final rank ensemble",
+    "Permutation may undervalue correlated features",
+    "SHAP is in log-odds units and does not establish causation",
+    "v006 OOF and original validation are different evaluation scopes"
+  ]
+}

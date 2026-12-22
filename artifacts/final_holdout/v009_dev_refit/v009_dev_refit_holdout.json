@@ -1,0 +1,15 @@
+{
+  "version": "v009-dev-refit",
+  "rows": 104954,
+  "id_unique": true,
+  "score_finite": true,
+  "score_min": -4.125688834978945,
+  "score_max": 4.427617124276001,
+  "score_sha256": "2bdb100363fdbebbad955b60f53b8eb666df820d8a1549fcf0ab5a6441351abe",
+  "holdout_labels_used": false,
+  "composition": {
+    "v006": "0.5*normal(v004_probability) + 0.5*normal(0.2*normal(glm)+0.3*normal(raw_stair)+0.5*normal(value_te))",
+    "v008": "0.35*normal(v006_score) + 0.65*normal(mean(logit(v007/v008 pool)))",
+    "v009": "0.5*normal(v008_score) + 0.5*normal(mean(logit(RealMLP A/B pool)))"
+  }
+}

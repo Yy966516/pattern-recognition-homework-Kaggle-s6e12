@@ -1,0 +1,25 @@
+{
+  "weight": 0.65,
+  "auc": 0.8380124059338998,
+  "gain": 9.894566618473544e-05,
+  "selection_gain": 8.031432704092012e-05,
+  "check_gain": 0.00012051692984316187,
+  "block_gains": [
+    0.00021132280629221345,
+    2.7369561695911315e-05,
+    0.00013265858985322954,
+    5.773358075589208e-05,
+    7.916639662242098e-05
+  ],
+  "positive_blocks": 5,
+  "rows": 299867,
+  "sha256": "b273390b2c9d556b8af5cf38f26aa897bb2437024a10132c8a74a62684297018",
+  "kaggle_score": 0.83801,
+  "kaggle_rank": null,
+  "holdout_used": false,
+  "incumbent": "v007",
+  "base": "v006",
+  "new_pool_members": 8,
+  "new_model_training_rows": 489782,
+  "limitation": "Both halves and blocks are reused development validation; not a fresh independent test or nested CV."
+}

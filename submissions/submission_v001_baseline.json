@@ -1,0 +1,16 @@
+{
+  "file": "submission_v001_baseline.csv",
+  "model": "LogisticRegression",
+  "training_rows": 20000,
+  "validation_auc": 0.8303996475862886,
+  "rows": 299867,
+  "probability_min": 0.000749426534845755,
+  "probability_max": 0.9923400578827273,
+  "sha256": "cd2edd88bb5a35590ff663c3c0769ae5d493b02570cc0733746c318566bd7cba",
+  "status": "ready_for_user_upload",
+  "kaggle_score": 0.83094,
+  "kaggle_rank": 2051,
+  "note": "Provisional model trained on common_train only; holdout not evaluated; not final full-data fit",
+  "kaggle_total_teams": 2124,
+  "result_source": "user-reported"
+}

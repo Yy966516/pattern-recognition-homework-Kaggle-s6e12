@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "threads": 8,
+  "early_stopping_rounds": 80,
+  "trials": [
+    {"name":"spline_k5_C1", "kind":"spline", "params":{"n_knots":5,"C":1.0}},
+    {"name":"spline_k9_C1", "kind":"spline", "params":{"n_knots":9,"C":1.0}},
+    {"name":"lgb_leaves15", "kind":"lightgbm", "params":{"n_estimators":1800,"learning_rate":0.035,"num_leaves":15,"min_child_samples":200,"reg_lambda":10.0,"colsample_bytree":0.9}},
+    {"name":"lgb_leaves31", "kind":"lightgbm", "params":{"n_estimators":1800,"learning_rate":0.035,"num_leaves":31,"min_child_samples":300,"reg_lambda":20.0,"colsample_bytree":0.9}},
+    {"name":"cat_depth5", "kind":"catboost", "params":{"iterations":1800,"learning_rate":0.045,"depth":5,"l2_leaf_reg":10}},
+    {"name":"cat_depth7", "kind":"catboost", "params":{"iterations":1600,"learning_rate":0.045,"depth":7,"l2_leaf_reg":15}}
+  ],
+  "blend": {"minimum_validation_gain": 0.00002,"weight_step":0.1,"methods":["probability","rank"]},
+  "refit_scope":"train_plus_validation_only_holdout_excluded"
+}

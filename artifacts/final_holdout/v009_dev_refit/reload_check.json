@@ -1,0 +1,13 @@
+{
+  "frozen_file": "predictions/v009_dev_refit_holdout.csv",
+  "reloaded_file": "predictions/v009_dev_refit_holdout_reload.csv",
+  "max_abs_score_diff": 4.368390078512974e-05,
+  "rank_flips_of_104954": 23,
+  "max_rank_shift": 3.0,
+  "frozen_auc": 0.8382331363361971,
+  "reloaded_auc": 0.8382331350948287,
+  "abs_auc_diff": 1.2413684524759105e-09,
+  "frozen_ap": 0.5494618296490394,
+  "reloaded_ap": 0.5494618290874419,
+  "conclusion": "The unified inference entry reproduced the frozen ranking within numerical precision; metric difference is below 2e-9. The frozen predictions remain the official result."
+}

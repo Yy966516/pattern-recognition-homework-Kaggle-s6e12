@@ -1,0 +1,36 @@
+{
+  "models": [
+    {
+      "seed": 43,
+      "smoothing": 20,
+      "leaves": 8,
+      "rounds": 850,
+      "glm_C": 0.5
+    },
+    {
+      "seed": 137,
+      "smoothing": 20,
+      "leaves": 8,
+      "rounds": 850,
+      "glm_C": 0.5
+    },
+    {
+      "seed": 2026,
+      "smoothing": 50,
+      "leaves": 12,
+      "rounds": 1050,
+      "glm_C": 0.2
+    }
+  ],
+  "weights": [
+    0.35,
+    0.5,
+    0.65,
+    0.8
+  ],
+  "new_pool": "equal log-odds mean of previous two and all six new models",
+  "selection_seed": 842,
+  "selection_fraction": 0.5,
+  "minimum_gain": 2e-05,
+  "minimum_positive_blocks": 4
+}

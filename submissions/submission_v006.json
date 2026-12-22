@@ -1,0 +1,133 @@
+{
+  "own_ensemble_oof_auc": 0.8356591963282142,
+  "nested_selection_auc": 0.8356591963282142,
+  "weights": {
+    "glm": 0.2,
+    "raw_stair": 0.3,
+    "value_te": 0.5
+  },
+  "own_ensemble_weight": 0.5,
+  "incumbent": "v004",
+  "rows": 299867,
+  "holdout_used": false,
+  "development_rows": 594735,
+  "fold_selection": [
+    {
+      "fold": 1,
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "auc": 0.8372719729340686
+    },
+    {
+      "fold": 2,
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "auc": 0.8343396561919783
+    },
+    {
+      "fold": 3,
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "auc": 0.8362032866146825
+    },
+    {
+      "fold": 4,
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "auc": 0.8358276671349925
+    },
+    {
+      "fold": 5,
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "auc": 0.834677289350057
+    }
+  ],
+  "common_validation": [
+    {
+      "new_weight": 0,
+      "auc": 0.8374888775194765
+    },
+    {
+      "new_weight": 0.1,
+      "auc": 0.8375571902002948
+    },
+    {
+      "new_weight": 0.2,
+      "auc": 0.8376037730939738
+    },
+    {
+      "new_weight": 0.3,
+      "auc": 0.8376293263404745
+    },
+    {
+      "new_weight": 0.4,
+      "auc": 0.837632184003932
+    },
+    {
+      "new_weight": 0.5,
+      "auc": 0.8376161242332318
+    },
+    {
+      "new_weight": 0.75,
+      "auc": 0.8374838151599715
+    },
+    {
+      "new_weight": 1,
+      "auc": 0.83721923487563
+    }
+  ],
+  "sha256": "36cda63c1e830a78e2f86e8c765dc1621ce7873add3c29b1fc0e3114914e12cf",
+  "kaggle_score": 0.83777,
+  "kaggle_rank": 1055,
+  "kaggle_total_teams": 2181,
+  "limitation": "Outer-fold fits overlap with meta-fold training models; nested weights diagnostic is not fully nested retraining. Incumbent blend lacks fully matched OOF.",
+  "common_validation_selected_auc": 0.8376161242332318,
+  "common_fold_gains": [
+    {
+      "fold": 1,
+      "v004": 0.8321241541657279,
+      "v006": 0.8322881853484094,
+      "gain": 0.00016403118268148997
+    },
+    {
+      "fold": 2,
+      "v004": 0.8378052000925972,
+      "v006": 0.8380047465398607,
+      "gain": 0.0001995464472634989
+    },
+    {
+      "fold": 3,
+      "v004": 0.8358188122603223,
+      "v006": 0.8358280285413016,
+      "gain": 9.21628097927396e-06
+    },
+    {
+      "fold": 4,
+      "v004": 0.8417091256801699,
+      "v006": 0.841691681447705,
+      "gain": -1.7444232464858267e-05
+    },
+    {
+      "fold": 5,
+      "v004": 0.8401288861838947,
+      "v006": 0.8403715844999862,
+      "gain": 0.00024269831609147197
+    }
+  ]
+}
