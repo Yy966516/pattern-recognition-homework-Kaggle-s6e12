@@ -4,6 +4,8 @@
 
 > 本仓库是课程作业的代码与报告展示。原始比赛数据、模型权重、训练缓存和用户提供的参考笔记不在此公开仓库中；复现训练需从 Kaggle 自行下载数据。
 
+公开仓库地址：<https://github.com/Yy966516/pattern-recognition-homework-Kaggle-s6e12>
+
 ## 项目结果摘要
 
 | 版本 | Kaggle 公共榜 AUC | 排名快照 |
@@ -105,7 +107,6 @@ python scripts/audit_v9.py
 - 完整排名/提交页面截图（学生本人 Kaggle 页面）；
 - 个人心得最终确认；
 - 姓名、学号与课程要求的最终文件命名；
-- 公开仓库地址：<https://github.com/Yy966516/pattern-recognition-homework-Kaggle-s6e12>。
 
 ## AI 使用说明
 
